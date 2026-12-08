@@ -3471,9 +3471,13 @@
     {
       "date": "2026-10-01",
       "rate": 3.88
+    },
+    {
+      "date": "2026-11-01",
+      "rate": 3.88
     }
   ],
   "series_id": "FEDFUNDS",
   "source": "FRED (Federal Reserve Bank of St. Louis)",
-  "generated_at": "2026-12-01T03:30:36.634634+00:00"
+  "generated_at": "2026-12-08T02:46:46.286280+00:00"
 }
